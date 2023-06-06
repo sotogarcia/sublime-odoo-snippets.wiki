@@ -1,13 +1,16 @@
 ## Models
 
-### Required python libraries
+## Required python libraries
 
-import-base-openerp
-import-exceptions-usererror
-import-exceptions-validationerror
-import_expression
-import_tools
-import_translate
+### Main libraries
+
+### Exceptions
+
+### SQL expressions
+
+### Tools 
+
+### Others
 
 ### models.Model
 
