@@ -1,5 +1,14 @@
 ## Models
 
+### Required python libraries
+
+import-base-openerp
+import-exceptions-usererror
+import-exceptions-validationerror
+import_expression
+import_tools
+import_translate
+
 ### models.Model
 
 ## Model attributes
@@ -7,6 +16,8 @@
 ### _inherit
 
 ### _inherits
+
+### _auto
 
 ## Fields
 
@@ -38,4 +49,18 @@
 
 ### copy
 
+### browse
+
+### search
+
+## Constraints
+
+### _sql_contraints
+### constrains
+
+## Others
+
+### full-view-relationship
+
+### res-config-settings
 
